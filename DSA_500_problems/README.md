@@ -48,3 +48,15 @@ IV. BACKTRACKING
 - [x] 11. [Find all binary strings that can be formed from given wildcard pattern](BACKTRACKING/problem_11/)
 - [x] 12. [K-Partition Problem | Printing all Partitions](BACKTRACKING/problem_12/)
 - [x] 15. [Find minimum number possible by doing at-most K swaps](BACKTRACKING/problem_15/)
+
+V. BINARY
+- [x] 1. [Bit Hacks — Part 1 (Basic)](BINARY/problem_1/)
+- [x] 2. [Bit Hacks — Part 2 (Playing with k’th bit)](BINARY/problem_2/)
+- [x] 5. [Bit Hacks — Part 5 (Find absolute value of an integer without branching)](BINARY/problem_5/)
+- [x] 10. [Find the minimum or maximum of two integers without using branching](BINARY/problem_10/)
+- [x] 17. [Find odd occurring element in an array in single traversal](BINARY/problem_17/)
+- [x] 29. [Circular shift on binary representation of an integer by k positions](BINARY/problem_29/)
+- [x] 30. [Solve given set of problems without using multiplication or division operators](BINARY/problem_30/)
+- [x] 31. [Reverse Bits of an integer using lookup table](BINARY/problem_31/)
+- [x] 33. [Efficiently implement power function | Recursive and Iterative](BINARY/problem_33/)
+- [x] 37. [Find all odd occurring elements in an array having limited range of elements](BINARY/problem_37/)
