@@ -60,3 +60,15 @@ V. BINARY
 - [x] 31. [Reverse Bits of an integer using lookup table](BINARY/problem_31/)
 - [x] 33. [Efficiently implement power function | Recursive and Iterative](BINARY/problem_33/)
 - [x] 37. [Find all odd occurring elements in an array having limited range of elements](BINARY/problem_37/)
+
+VI. DIVIDE & CONQUER
+- [x] 4. [Find first or last occurrence of a given number in a sorted array](DIVIDE_AND_CONQUER/problem_4/)
+- [x] 5. [Count occurrences of a number in a sorted array with duplicates](DIVIDE_AND_CONQUER/problem_5/)
+- [x] 6. [Find smallest missing element from a sorted array](DIVIDE_AND_CONQUER/problem_6/)
+- [x] 8. [Search in a nearly sorted array in O(logn) time](DIVIDE_AND_CONQUER/problem_8/)
+- [x] 10. [Find the peak element in an array](DIVIDE_AND_CONQUER/problem_10/)
+- [x] 12. [Find Minimum and Maximum element in an array using minimum comparisons](DIVIDE_AND_CONQUER/problem_12/)
+- [x] 15. [Division of Two Numbers using Binary Search Algorithm](DIVIDE_AND_CONQUER/problem_15/)
+- [x] 21. [Interpolation search](DIVIDE_AND_CONQUER/problem_21/)
+- [x] 22. [Merge Sort Algorithm](DIVIDE_AND_CONQUER/problem_22/)
+- [x] 29. [Quicksort using Dutch National Flag Algorithm](DIVIDE_AND_CONQUER/problem_29/)
