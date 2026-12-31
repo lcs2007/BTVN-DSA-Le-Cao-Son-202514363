@@ -116,3 +116,15 @@ VIII. GRAPHS
 - [x] 25. [Check if given Graph is Strongly Connected or not using one DFS Traversal](GRAPHS/problem_25/)
 - [x] 27. [Kruskal’s Algorithm for finding Minimum Spanning Tree](GRAPHS/problem_27/)
 - [x] 37. [Greedy coloring of graph](GRAPHS/problem_37/)
+
+IX. HEAP
+- [x] 1. [Introduction to Priority Queues using Binary Heaps](HEAP/problem_1/)
+- [x] 2. [Min Heap and Max Heap Implementation in C++](HEAP/problem_2/)
+- [x] 4. [Heap Sort](HEAP/problem_4/)
+- [x] 5. [Check if given array represents min heap or not](HEAP/problem_5/)
+- [x] 8. [Sort a K-Sorted Array](HEAP/problem_8/)
+- [x] 11. [Find smallest range with at-least one element from each of the given lists](HEAP/problem_11/)
+- [x] 12. [Merge M sorted lists each containing N elements](HEAP/problem_12/)
+- [x] 13. [External merge sort](HEAP/problem_13/)
+- [x] 14. [Huffman Coding](HEAP/problem_14/)
+- [x] 16. [Find first k non-repeating characters in a string in single traversal](HEAP/problem_16/)
