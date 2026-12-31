@@ -104,3 +104,15 @@ VII. DYNAMIC PROGRAMMING
 - [x] 54. [Maximum Length Snake Sequence](DYNAMIC_PROGRAMMING/problem_54/)
 - [x] 58. [Longest Increasing Subsequence using LCS](DYNAMIC_PROGRAMMING/problem_58/)
 - [x] 59. [Determine negative-weight cycle in a graph](DYNAMIC_PROGRAMMING/problem_59/)
+
+VIII. GRAPHS
+- [x] 4. [Implement Graph Data Structure in C](GRAPHS/problem_4/)
+- [x] 6. [Breadth First Search (BFS) | Iterative & Recursive Implementation](GRAPHS/problem_6/)
+- [x] 10. [Bipartite Graph](GRAPHS/problem_10/)
+- [x] 13. [Topological Sorting in a DAG](GRAPHS/problem_13/)
+- [x] 16. [Check if an undirected graph contains cycle or not](GRAPHS/problem_16/)
+- [x] 19. [2-Edge Connectivity in the graph](GRAPHS/problem_19/)
+- [x] 20. [2-Vertex Connectivity in the graph](GRAPHS/problem_20/)
+- [x] 25. [Check if given Graph is Strongly Connected or not using one DFS Traversal](GRAPHS/problem_25/)
+- [x] 27. [Kruskal’s Algorithm for finding Minimum Spanning Tree](GRAPHS/problem_27/)
+- [x] 37. [Greedy coloring of graph](GRAPHS/problem_37/)
