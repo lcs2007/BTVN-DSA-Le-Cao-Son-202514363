@@ -122,11 +122,16 @@ IX. HEAP
 - [x] 2. [Min Heap and Max Heap Implementation in C++](HEAP/problem_2/)
 - [x] 4. [Heap Sort](HEAP/problem_4/)
 - [x] 5. [Check if given array represents min heap or not](HEAP/problem_5/)
+- [x] 6. [Convert Max Heap to Min Heap in linear time](HEAP/problem_6/)
+- [x] 7. [Find K’th largest element in an array](HEAP/problem_7/)
 - [x] 8. [Sort a K-Sorted Array](HEAP/problem_8/)
+- [x] 9. [Merge M sorted lists of variable length](HEAP/problem_9/)
+- [x] 10. [Find K’th smallest element in an array](HEAP/problem_10/)
 - [x] 11. [Find smallest range with at-least one element from each of the given lists](HEAP/problem_11/)
 - [x] 12. [Merge M sorted lists each containing N elements](HEAP/problem_12/)
 - [x] 13. [External merge sort](HEAP/problem_13/)
 - [x] 14. [Huffman Coding](HEAP/problem_14/)
+- [x] 15. [Find first k maximum occurring words in given set of strings](HEAP/problem_15/)
 - [x] 16. [Find first k non-repeating characters in a string in single traversal](HEAP/problem_16/)
 
 X. LINKED LIST
