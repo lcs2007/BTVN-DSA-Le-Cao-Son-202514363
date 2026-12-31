@@ -128,3 +128,15 @@ IX. HEAP
 - [x] 13. [External merge sort](HEAP/problem_13/)
 - [x] 14. [Huffman Coding](HEAP/problem_14/)
 - [x] 16. [Find first k non-repeating characters in a string in single traversal](HEAP/problem_16/)
+
+X. LINKED LIST
+- [x] 4. [Static Linked List in C](LINKED_LIST/problem_4/)
+- [x] 6. [Delete Linked List](LINKED_LIST/problem_6/)
+- [x] 11. [Remove duplicates from a sorted linked list](LINKED_LIST/problem_11/)
+- [x] 15. [Construct a linked list by merging alternate nodes of two given lists](LINKED_LIST/problem_15/)
+- [x] 17. [Merge Sort Algorithm for Singly Linked List](LINKED_LIST/problem_17/)
+- [x] 19. [Reverse linked list | Part 1 (Iterative Solution)](LINKED_LIST/problem_19/)
+- [x] 21. [Reverse every group of k nodes in given linked list](LINKED_LIST/problem_21/)
+- [x] 35. [Rearrange the linked list so that it has alternating high, low values](LINKED_LIST/problem_35/)
+- [x] 36. [Rearrange a Linked List by Separating Odd Nodes from the Even Ones](LINKED_LIST/problem_36/)
+- [x] 37. [Calculate height of a binary tree with leaf nodes forming a circular doubly linked list](LINKED_LIST/problem_37/)
