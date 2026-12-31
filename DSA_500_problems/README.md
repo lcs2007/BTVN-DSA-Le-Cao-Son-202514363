@@ -46,6 +46,12 @@ III. BST
 - [x] 8. [Find Lowest Common Ancestor (LCA) of two nodes in a Binary Search Tree](BST/problem_8/)
 - [x] 9. [Find K’th smallest and K’th largest element in BST](BST/problem_9/)
 - [x] 10. [Floor and Ceil in a Binary Search Tree](BST/problem_10/)
+- [x] 11. [Find optimal cost to construct binary search tree](BST/problem_11/)
+- [x] 12. [Convert a Binary Tree to BST by maintaining its original structure](BST/problem_12/)
+- [x] 13. [Remove nodes from BST that have keys outside the valid range](BST/problem_13/)
+- [x] 14. [Find a pair with given sum in a BST](BST/problem_14/)
+- [x] 15. [Find inorder successor for given key in a BST](BST/problem_15/)
+- [x] 16. [Replace every element of an array with the least greater element on its right](BST/problem_16/)
 
 IV. BACKTRACKING
 - [x] 1. [Print all possible solutions to N Queens problem](BACKTRACKING/problem_1/)
