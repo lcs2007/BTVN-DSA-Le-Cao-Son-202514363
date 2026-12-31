@@ -34,6 +34,10 @@ II. BINARY TREE
 - [x] 8. [Spiral Order Traversal of Binary Tree](BINARY_TREE/problem_8/)
 - [x] 9. [Reverse Level Order Traversal of Binary Tree](BINARY_TREE/problem_9/)
 - [x] 10. [Print all nodes of a given binary tree in specific order](BINARY_TREE/problem_10/)
+- [x] 12. [Print Bottom View of Binary Tree](BINARY_TREE/problem_12/)
+- [x] 27. [Print all paths from root to leaf nodes in given binary tree](BINARY_TREE/problem_27/)
+- [x] 36. [Sink nodes containing zero to the bottom of the binary tree](BINARY_TREE/problem_36/)
+- [x] 48. [Build Binary Tree from given Parent array](BINARY_TREE/problem_48/)
 
 III. BST
 - [x] 1. [Insertion in BST](BST/problem_1/)
