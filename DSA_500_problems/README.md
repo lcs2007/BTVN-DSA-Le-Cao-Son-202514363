@@ -92,3 +92,15 @@ VI. DIVIDE & CONQUER
 - [x] 21. [Interpolation search](DIVIDE_AND_CONQUER/problem_21/)
 - [x] 22. [Merge Sort Algorithm](DIVIDE_AND_CONQUER/problem_22/)
 - [x] 29. [Quicksort using Dutch National Flag Algorithm](DIVIDE_AND_CONQUER/problem_29/)
+
+VII. DYNAMIC PROGRAMMING
+- [x] 3. [Longest Common Subsequence | Space optimized version](DYNAMIC_PROGRAMMING/problem_3/)
+- [x] 28. [Rod Cutting](DYNAMIC_PROGRAMMING/problem_28/)
+- [x] 29. [Maximum Product Rod Cutting](DYNAMIC_PROGRAMMING/problem_29/)
+- [x] 35. [Collect maximum points in a matrix by satisfying given constraints](DYNAMIC_PROGRAMMING/problem_35/)
+- [x] 39. [Word Break Problem | Using Trie Data Structure](DYNAMIC_PROGRAMMING/problem_39/)
+- [x] 46. [Find maximum sum submatrix present in a given matrix](DYNAMIC_PROGRAMMING/problem_46/)
+- [x] 49. [Single-Source Shortest Paths — Bellman Ford Algorithm](DYNAMIC_PROGRAMMING/problem_49/)
+- [x] 54. [Maximum Length Snake Sequence](DYNAMIC_PROGRAMMING/problem_54/)
+- [x] 58. [Longest Increasing Subsequence using LCS](DYNAMIC_PROGRAMMING/problem_58/)
+- [x] 59. [Determine negative-weight cycle in a graph](DYNAMIC_PROGRAMMING/problem_59/)
